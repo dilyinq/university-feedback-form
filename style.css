@@ -60,7 +60,6 @@ body {
   box-shadow: var(--shadow-card);
 }
 
-/* Левая информационная панель */
 .contact-card__intro {
   position: relative;
   padding: 54px 44px;
